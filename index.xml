@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="tijo" commit="19cb7c9882122c66c14d1ecea7cf6d680c1a4b6b">
+<index version="1" name="tijo" commit="35fa69b6ec4d88851c63f24ca217b8a12c55bee7">
   <category name="jolll">
     <reapack name="Empty1.theme" type="theme" desc="Empty (test)">
       <version name="1.0" author="Jolaff" time="2026-11-28T03:38:12Z">
         <source file="Empty1.ReaperThemeZip">https://github.com/Jolaff1/tijo---theme-1/raw/19cb7c9882122c66c14d1ecea7cf6d680c1a4b6b/jolll/Empty1.ReaperThemeZip</source>
+      </version>
+      <version name="1.1" author="tijo" time="2026-11-28T03:40:41Z">
+        <source file="Empty1.ReaperThemeZip">https://github.com/Jolaff1/tijo---theme-1/raw/35fa69b6ec4d88851c63f24ca217b8a12c55bee7/jolll/Empty1.ReaperThemeZip</source>
       </version>
     </reapack>
     <reapack name="tijo - script 1.lua" type="script" desc="Mon script de test">

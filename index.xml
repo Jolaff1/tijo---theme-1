@@ -1,2 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="tijo"/>
+<index version="1" name="tijo" commit="3ee60853cde708b39038965d8b50a23e9cb234cb">
+  <category name="jolll">
+    <reapack name="tijo - script 1.lua" type="script" desc="Mon script de test">
+      <version name="1.0" author="Jo tijo" time="2026-11-28T03:33:56Z">
+        <source main="main">https://github.com/Jolaff1/tijo---theme-1/raw/3ee60853cde708b39038965d8b50a23e9cb234cb/jolll/tijo%20-%20script%201.lua</source>
+      </version>
+    </reapack>
+  </category>
+</index>
